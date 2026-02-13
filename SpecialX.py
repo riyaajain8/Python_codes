@@ -1,0 +1,6 @@
+if__name__ == "__main__":
+    print("Self Executable file")
+else:
+    print("Module file")
+
+

@@ -1,0 +1,49 @@
+#Command line input
+
+import psutil
+import sys
+
+def main():
+    Border = "-"*50
+    print(Border)
+    print("-----Marvellous Platform Surveillance System------")
+    print(Border)
+
+    if(len(sys.argv) == 2):
+        if(sys.argv[1] == "--h" or sys.argv[1] =="--H"):
+            print("This script is used to")
+            print("1: Create automatic logs")
+            print("2: Executes periodically")
+            print("3: Sends the mail with log")
+            print("4: Store information about processes")
+            print("5: Store information about CPU")
+            print("6: Store informtion about RAM usage")
+            print("7: Store information about secondary storage")
+
+        elif(sys.argv[1] == "--u" or sys.argv[1] == "--U"):
+            print("Use the automation script as")
+            print("ScriptName.py TimeInterval DirectoryName")
+            print("TimeInterval : the time in minutes for periodic scheduling")
+            print("DirectoryName : Name of directory to create auto logs")
+
+        else:
+            print("Unable to proced as there is no such option")
+            print("Please use --h or --u to get more details")
+
+    #python Demo.py 5 Marvellous
+    elif(len(sys.argv) == 3):
+        print("Inside projects logic")
+        print("Time interval:",sys.argv[1])
+        print("Directory name:",sys.argv[2])
+
+    else:
+        print("Invalid number of command line arguments")
+        print("Unable to proced as there is no such option")
+        print("Please use --h or --u to get more details")
+
+    print(Border)
+    print("----------Thankyou for using our script-----------")
+    print(Border)
+
+if __name__ =="__main__":
+    main()
